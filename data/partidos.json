@@ -485,8 +485,8 @@
    "time": "20:30",
    "h": "SLC",
    "a": "SIT",
-   "hg": null,
-   "ag": null,
+   "hg": 7,
+   "ag": 3,
    "post": false
   },
   {
