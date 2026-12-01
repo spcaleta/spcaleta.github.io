@@ -6,7 +6,7 @@
   },
   {
    "nombre": "Martin",
-   "goles": 1
+   "goles": 2
   },
   {
    "nombre": "Juan",
@@ -18,7 +18,7 @@
   },
   {
    "nombre": "Gerva",
-   "goles": 4
+   "goles": 6
   },
   {
    "nombre": "Tarek",
@@ -38,7 +38,7 @@
   },
   {
    "nombre": "Ivan",
-   "goles": 0
+   "goles": 1
   },
   {
    "nombre": "Raul",
@@ -51,6 +51,10 @@
   {
    "nombre": "Carlos",
    "goles": 0
+  },
+  {
+   "nombre": "Ariel",
+   "goles": 3
   }
  ]
 }
