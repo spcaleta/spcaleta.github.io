@@ -30,7 +30,7 @@
   },
   {
    "nombre": "Chemi",
-   "goles": 0
+   "goles": 1
   },
   {
    "nombre": "Cristian",
@@ -38,11 +38,11 @@
   },
   {
    "nombre": "Ivan",
-   "goles": 1
+   "goles": 3
   },
   {
    "nombre": "Raul",
-   "goles": 0
+   "goles": 2
   },
   {
    "nombre": "Marcos",
@@ -54,7 +54,7 @@
   },
   {
    "nombre": "Ariel",
-   "goles": 3
+   "goles": 5
   }
  ]
 }
