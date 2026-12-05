@@ -55,7 +55,7 @@
   },
   {
    "nombre": "Carlos",
-   "arbitros": false
+   "arbitros": true
   }
  ]
 }
