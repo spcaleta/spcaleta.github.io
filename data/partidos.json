@@ -371,13 +371,13 @@
   {
    "id": "j4-2",
    "j": 4,
-   "date": "2026-11-17",
+   "date": "2026-12-08",
    "time": "20:30",
    "h": "SLC",
    "a": "NAS",
-   "hg": null,
-   "ag": null,
-   "post": true
+   "hg": 8,
+   "ag": 4,
+   "post": false
   },
   {
    "id": "j4-3",
@@ -485,7 +485,7 @@
    "time": "20:30",
    "h": "SLC",
    "a": "SIT",
-   "hg": 7,
+   "hg": 6,
    "ag": 3,
    "post": false
   },
@@ -496,8 +496,8 @@
    "time": "21:30",
    "h": "CRA",
    "a": "NAS",
-   "hg": null,
-   "ag": null,
+   "hg": 3,
+   "ag": 8,
    "post": false
   },
   {
@@ -507,8 +507,8 @@
    "time": "20:30",
    "h": "ROY",
    "a": "DIS",
-   "hg": null,
-   "ag": null,
+   "hg": 2,
+   "ag": 3,
    "post": false
   },
   {
@@ -518,8 +518,8 @@
    "time": "21:30",
    "h": "MAS",
    "a": "VIV",
-   "hg": null,
-   "ag": null,
+   "hg": 6,
+   "ag": 1,
    "post": false
   },
   {
@@ -529,8 +529,8 @@
    "time": "21:00",
    "h": "QUI",
    "a": "BOM",
-   "hg": null,
-   "ag": null,
+   "hg": 4,
+   "ag": 4,
    "post": false
   },
   {
@@ -540,8 +540,8 @@
    "time": "22:00",
    "h": "GAL",
    "a": "HAR",
-   "hg": null,
-   "ag": null,
+   "hg": 3,
+   "ag": 1,
    "post": false
   },
   {
