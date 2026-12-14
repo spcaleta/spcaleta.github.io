@@ -551,8 +551,8 @@
    "time": "20:30",
    "h": "ROY",
    "a": "SLC",
-   "hg": null,
-   "ag": null,
+   "hg": 3,
+   "ag": 5,
    "post": false
   },
   {
