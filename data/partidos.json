@@ -320,9 +320,9 @@
    "time": "21:30",
    "h": "SIT",
    "a": "GAL",
-   "hg": null,
-   "ag": null,
-   "post": true
+   "hg": 4,
+   "ag": 1,
+   "post": false
   },
   {
    "id": "j3-4",
@@ -331,9 +331,9 @@
    "time": "21:00",
    "h": "ROY",
    "a": "QUI",
-   "hg": null,
-   "ag": null,
-   "post": true
+   "hg": 5,
+   "ag": 4,
+   "post": false
   },
   {
    "id": "j3-5",
@@ -342,9 +342,9 @@
    "time": "22:00",
    "h": "MAS",
    "a": "HAR",
-   "hg": null,
-   "ag": null,
-   "post": true
+   "hg": 4,
+   "ag": 3,
+   "post": false
   },
   {
    "id": "j4-0",
@@ -562,8 +562,8 @@
    "time": "21:30",
    "h": "MAS",
    "a": "DIS",
-   "hg": null,
-   "ag": null,
+   "hg": 3,
+   "ag": 5,
    "post": false
   },
   {
@@ -573,8 +573,8 @@
    "time": "20:30",
    "h": "QUI",
    "a": "GAL",
-   "hg": null,
-   "ag": null,
+   "hg": 6,
+   "ag": 2,
    "post": false
   },
   {
@@ -584,8 +584,8 @@
    "time": "21:30",
    "h": "HAR",
    "a": "VIV",
-   "hg": null,
-   "ag": null,
+   "hg": 6,
+   "ag": 0,
    "post": false
   },
   {
@@ -595,8 +595,8 @@
    "time": "21:00",
    "h": "SIT",
    "a": "NAS",
-   "hg": null,
-   "ag": null,
+   "hg": 7,
+   "ag": 4,
    "post": false
   },
   {
@@ -606,8 +606,8 @@
    "time": "22:00",
    "h": "BOM",
    "a": "CRA",
-   "hg": null,
-   "ag": null,
+   "hg": 6,
+   "ag": 0,
    "post": false
   },
   {
